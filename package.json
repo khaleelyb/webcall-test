@@ -1,0 +1,14 @@
+{
+  "name": "webrtc-video-call-vercel",
+  "version": "1.0.0",
+  "description": "A simple WebRTC video call application designed for Vercel deployment.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
